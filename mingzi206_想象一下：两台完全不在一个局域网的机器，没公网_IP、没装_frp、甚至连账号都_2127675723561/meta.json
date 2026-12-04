@@ -1,0 +1,12 @@
+{
+  "url": "https://x.com/mingzi206/status/2127675723561554223",
+  "status": "success",
+  "title": "想象一下：两台完全不在一个局域网的机器，没公网 IP、没装 frp、甚至连账号都不用登、root 权限也不用给，丢一串暗号过去，直接建立 WireGuard 端到端加密直连\n\n这就是 Tailscal",
+  "author": "mingzi206",
+  "published_date": "2026-12-01",
+  "folder_name": "mingzi206_想象一下：两台完全不在一个局域网的机器，没公网_IP、没装_frp、甚至连账号都_2127675723561",
+  "local_path": "mingzi206_想象一下：两台完全不在一个局域网的机器，没公网_IP、没装_frp、甚至连账号都_2127675723561/mingzi206_想象一下：两台完全不在一个局域网的机器，没公网_IP、没装_frp、甚至连账号都_2127675723561.html",
+  "timestamp": "2026-12-05T02:41:36.957937",
+  "failure_reason": "",
+  "source": "cli"
+}
